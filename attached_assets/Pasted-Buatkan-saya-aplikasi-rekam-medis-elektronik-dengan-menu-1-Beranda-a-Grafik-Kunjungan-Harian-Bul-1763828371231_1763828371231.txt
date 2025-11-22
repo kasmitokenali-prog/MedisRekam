@@ -1,0 +1,90 @@
+Buatkan saya aplikasi rekam medis elektronik dengan menu
+1.	Beranda
+a.	Grafik Kunjungan Harian Bulan ini
+b.	10 Diagnosa Penyakit terbanyak Bulan ini
+c.	Jumlah Pasien Terdaftar
+2.	Pasien
+a.	Tambah Pasien Baru :
+•	No RM (Otomatis dengan format angka 5 digit)
+•	Nama
+•	NIK
+•	Jenis Kelamin (Laki-laki, Perempuan)
+•	Tanggal Lahir
+•	No. HP
+•	Alamat
+b.	Data Pasien
+•	No RM
+•	Nama
+•	NIK
+•	Jenis Kelamin 
+•	Tanggal Lahir
+•	Umur (Otomatis hitung dari tanggal lahir)
+•	No. HP
+•	Alamat
+•	Aksi (Lihat Rekam Medis, Edit, Hapus)
+3.	Pendaftaran
+a.	Cari Nama/NIK/NRM
+4.	Pelayanan
+a.	Tampilkan Tanggal
+b.	Tampilkan Pasien Terdaftar (Tambahkan Aksi “Layani”, Jika sudah selesai dilayani ubah status menjadi “Selesai”
+c.	Pada menu Layani tampilkan identitas pasien
+Asesmen pasien :
+•	Pilih Pemberi Pelayanan (Ambil dari data pegawai)
+•	Keluhan 
+•	Sistole
+•	Diastole
+•	Pernafasan
+•	Nadi
+•	Tinggi Badan
+•	Berat Badan
+•	IMT (Otomatis hitung IMT beserta keterangan)
+•	Riwayat Alergi
+•	Kesadaran (GCS) : (Composmentis (14-15), Apatis (12-13), Delirium (10-11), Somnolen (7-9), Sopor (5-6), Semi-coma (4), Coma (3)
+•	Pemeriksaan Diagnostik
+•	Diagnosa
+•	Terapi Obat (Ambil Data dari Stok Obat / BMHP).
+Tambahkan Kolom Jumlah 
+Tambahkan Dosis pemakaian Beserta Interval Pemakaian (dalam Jam)
+Tambahkan Aturan Pakai (Sesudah Makan, Sebelum Makan, Pemakaian Luar, Jika Diperlukan, Saat Makan)
+•	Catatan
+•	Status Pulang (Pulang, Rujuk, Batal Berobat)
+Tambahkan Tab Menu Untuk Surat Keterangan Sakit dan Surat Keterangan Sehat
+Tambahkan Tab Menu Riwayat Berobat
+5.	Farmasi
+a.	Tambah Obat / BMHP
+•	Nama Obat / BMHP
+•	Jumlah
+•	Expired Date
+•	Harga
+b.	Stok Obat / BMHP
+•	Nama Obat / BMHP
+•	Jumlah
+•	Expired Date
+•	Harga
+6.	Pegawai
+a.	Tambah Pegawai
+•	Nama
+•	NIK
+•	Jenis Tanaga Medis (Perawat, Bidan, Dokter, Farmasi, Administrasi)
+•	No. HP
+•	Alamat
+b.	Data Pegawai
+•	Nama
+•	NIK
+•	Jenis Tanaga Medis (Perawat, Bidan, Dokter, Farmasi, Administrasi)
+•	No. HP
+•	Alamat
+7.	Manajemen User
+a.	Tambah User Baru
+•	Username
+•	Password
+•	Nama Pegawai (Ambil Dari Data Pegawai)
+•	Jenis User (Superadmin, Admin, User)
+(Untuk Admin dan User tambahkan pilihan ceklis menu yang dapat diakses)
+b.	Data User
+•	Username
+•	Password (Hide)
+•	Nama Pegawai 
+•	Jenis User 
+
+Buatkan Juga Halaman Login
